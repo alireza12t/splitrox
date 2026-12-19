@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SplitRox: Hyrox race tracker for Apple Watch and iPhone</title>
+<meta name="description" content="Track every run and station of your Hyrox race from your wrist. Splits on Apple Watch, results and graphs on iPhone, for Singles and Doubles.">
+<link rel="canonical" href="https://alireza12t.github.io/splitrox/">
+<link rel="icon" type="image/png" href="assets/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0B0A09">
+<meta name="author" content="Alireza Toghiani">
+<meta property="og:site_name" content="SplitRox">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alireza12t.github.io/splitrox/">
+<meta property="og:title" content="SplitRox: Hyrox race tracker for Apple Watch and iPhone">
+<meta property="og:description" content="Track every run and station of your Hyrox race from your wrist. Splits on Apple Watch, results and graphs on iPhone, for Singles and Doubles.">
+<meta property="og:image" content="https://alireza12t.github.io/splitrox/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SplitRox on an iPhone and an Apple Watch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@DevMvRick">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "SplitRox", "description": "Apple Watch and iPhone app that times every run and station of a Hyrox race.", "url": "https://alireza12t.github.io/splitrox/", "applicationCategory": "HealthApplication", "operatingSystem": "iOS 18.0 or later, watchOS 11.0 or later", "image": "https://alireza12t.github.io/splitrox/assets/og-card.png", "screenshot": "https://alireza12t.github.io/splitrox/assets/shots/iphone-race.webp", "author": {"@type": "Person", "name": "Alireza Toghiani", "url": "https://alireza12t.github.io/", "sameAs": ["https://github.com/alireza12t", "https://x.com/DevMvRick"]}}</script>
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=1">
+<script src="assets/site.js?v=1" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="index.html"><img src="assets/icon.webp" alt="" width="36" height="36"><span>SplitRox</span></a>
+    <nav class="nav" id="nav" data-nav>
+      <a href="#features">Features</a>
+      <a href="#screens">Screenshots</a>
+      <a href="#beta">Beta</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <button class="menu-btn" data-menu aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero rock">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Apple Watch · iPhone</span>
+        <h1 class="title">SplitRox</h1>
+        <p class="tagline">Track every run and station of your Hyrox race from your wrist.</p>
+        <p class="lead">Tap your watch when you finish a run or a station. You see how you're doing against your goal while you race, and every split is on your iPhone after.</p>
+        <div class="cta">
+          <!-- TODO: put the public TestFlight link here once it exists (replace href="#" in both buttons and remove the "soon" notes). -->
+          <a class="btn" href="#">Join the TestFlight beta</a>
+        </div>
+        <p class="req">Invite link coming soon. iPhone on iOS 18 or later, Apple Watch on watchOS 11 or later.</p>
+        <div class="cta-sub">
+          <a href="#features">See what it does →</a>
+          <a href="support.html">Questions? Support →</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="phone"><img src="assets/shots/iphone-race.webp" width="600" height="1304" alt="Race summary on iPhone: 1:12:40, with a time for every run and station"></div>
+        <div class="watch"><img src="assets/shots/watch-station.webp" width="410" height="502" alt="Apple Watch during burpee broad jumps: split time, goal and heart rate"></div>
+      </div>
+    </div>
+  </section>
+  <div class="strip-band"></div>
+
+  <div class="wrap">
+    <div class="course">
+      <div class="course-head"><strong>1:12:40</strong><span>Sample race, all 16 splits</span></div>
+      <ol><li class="run" style="flex-grow:288"><span>Run 1</span><b>4:48</b></li><li class="station" style="flex-grow:261"><span>SkiErg</span><b>4:21</b></li><li class="run" style="flex-grow:302"><span>Run 2</span><b>5:02</b></li><li class="station" style="flex-grow:192"><span>Sled Push</span><b>3:12</b></li><li class="run" style="flex-grow:320"><span>Run 3</span><b>5:20</b></li><li class="station" style="flex-grow:245"><span>Sled Pull</span><b>4:05</b></li><li class="run" style="flex-grow:311"><span>Run 4</span><b>5:11</b></li><li class="station" style="flex-grow:270"><span>Burpees</span><b>4:30</b></li><li class="run" style="flex-grow:308"><span>Run 5</span><b>5:08</b></li><li class="station" style="flex-grow:252"><span>Row</span><b>4:12</b></li><li class="run" style="flex-grow:315"><span>Run 6</span><b>5:15</b></li><li class="station" style="flex-grow:112"><span>Farmers</span><b>1:52</b></li><li class="run" style="flex-grow:322"><span>Run 7</span><b>5:22</b></li><li class="station" style="flex-grow:280"><span>Lunges</span><b>4:40</b></li><li class="run" style="flex-grow:330"><span>Run 8</span><b>5:30</b></li><li class="station" style="flex-grow:252"><span>Wall Balls</span><b>4:12</b></li></ol>
+      <div class="key"><span class="run">Runs 41:36</span><span class="station">Stations 31:04</span></div>
+    </div>
+  </div>
+
+  <section id="why">
+    <div class="wrap split">
+      <div>
+        <h2>Know where the time went.</h2>
+        <p>A finish time doesn't tell you much. Was it the sled, or did your runs get slower after the burpees?</p>
+        <p>SplitRox times each part on its own and puts it next to your goal. In this sample race the sled push cost 26 seconds, and the wall balls won back more than a minute.</p>
+      </div>
+      <div class="split-visual"><div class="phone"><img loading="lazy" src="assets/shots/iphone-vs-goal.webp" width="600" height="1304" alt="Graph of each station against goal, with sled push 26 seconds over"></div></div>
+    </div>
+  </section>
+
+  <section id="features" class="tinted">
+    <div class="wrap">
+      <h2 class="section-title">What it does</h2>
+      <p class="section-sub">The watch handles the race. The iPhone handles before and after.</p>
+      <div class="ornament"></div>
+      <div class="features">
+        <div class="feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M9 6l.6-3h4.8l.6 3M9 18l.6 3h4.8l.6-3M12 10v2l1.5 1"/></svg></div><h3>One tap per split</h3><p>Finish a run or a station, tap the watch, and the next one starts. It already knows the order. Tapped by mistake? Undo is right there.</p></div>
+        <div class="feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/></svg></div><h3>Hands busy? Press the button</h3><p>On Apple Watch Ultra the Action button moves you on. Double tap works on Series 9, Ultra 2 and later.</p></div>
+        <div class="feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h4l2.5-7 4 13 2.5-6H21"/></svg></div><h3>Live numbers on your wrist</h3><p>See the time for this split, your goal for it, and how far ahead or behind you are. Stations can show heart rate and calories too.</p></div>
+        <div class="feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></div><h3>Every split on your iPhone</h3><p>Pace for each run. Time, calories and heart rate for each station. Graphs show where you lost time against your goal.</p></div>
+        <div class="feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg></div><h3>Post to Strava</h3><p>Send the race to Strava with a lap for every split. Nothing goes up until you tap Post.</p></div>
+        <div class="feature"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3.500 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5M15.5 5.300a3 3 0 0 1 0 5.400M17.500 14.500c2 .7 3 2.400 3 4.500"/></svg></div><h3>Singles and Doubles</h3><p>Pick your format, division and goal time. SplitRox works out a target for every run and station.</p></div>
+      </div>
+      <div class="proof">
+        <article><strong>16</strong><span>splits: 8 runs and 8 stations</span></article>
+        <article><strong>No</strong><span>account to create</span></article>
+        <article><strong>0</strong><span>ads or trackers</span></article>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip-band"></div>
+  <section class="rock" id="screens">
+    <div class="wrap">
+      <h2 class="section-title">A look inside</h2>
+      <p class="section-sub">On your watch</p>
+      <div class="ornament"></div>
+      <div class="gallery watches" tabindex="0" role="region" aria-label="Apple Watch screenshots">
+        <figure><div class="watch"><img loading="lazy" src="assets/shots/watch-run.webp" width="410" height="502" alt="Run 3 of 8, 2:34, goal 5:29"></div><figcaption>On a run</figcaption></figure>
+        <figure><div class="watch"><img loading="lazy" src="assets/shots/watch-station.webp" width="410" height="502" alt="Burpee broad jumps, 1:23, heart rate 158"></div><figcaption>At a station</figcaption></figure>
+        <figure><div class="watch"><img loading="lazy" src="assets/shots/watch-undo.webp" width="410" height="502" alt="Sled push done in 4:50, with an Undo button"></div><figcaption>Split done, with Undo</figcaption></figure>
+        <figure><div class="watch"><img loading="lazy" src="assets/shots/watch-menu.webp" width="410" height="502" alt="Menu with Pause, Undo split and End race"></div><figcaption>Pause or end</figcaption></figure>
+      </div>
+      <p class="section-sub second">On your iPhone</p>
+      <div class="gallery" tabindex="0" role="region" aria-label="iPhone screenshots">
+        <figure><div class="phone"><img loading="lazy" src="assets/shots/iphone-home.webp" width="600" height="1304" alt="Race ready screen with a goal of 1:14:00"></div><figcaption>Goal set, race ready</figcaption></figure>
+        <figure><div class="phone"><img loading="lazy" src="assets/shots/iphone-race.webp" width="600" height="1304" alt="Race summary with every split"></div><figcaption>Every split</figcaption></figure>
+        <figure><div class="phone"><img loading="lazy" src="assets/shots/iphone-vs-goal.webp" width="600" height="1304" alt="Each station against goal"></div><figcaption>Against your goal</figcaption></figure>
+        <figure><div class="phone card"><img loading="lazy" src="assets/shots/share-card.webp" width="600" height="1067" alt="Share picture with all 8 stations and their times"></div><figcaption>A picture to share</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <div class="strip-band"></div>
+
+  <section id="privacy">
+    <div class="wrap narrow">
+      <h2 class="section-title">Your race stays yours</h2>
+      <div class="ornament"></div>
+      <ul class="checks">
+        <li><strong>No account</strong>: no sign-up, no email.</li>
+        <li><strong>On your devices</strong>: races are saved on your watch and iPhone. I don't run a server, so I never see them.</li>
+        <li><strong>Apple Health</strong>: each race is saved there as a workout, if you allow it.</li>
+        <li><strong>Strava only if you want it</strong>: you connect it, and you tap Post.</li>
+      </ul>
+      <p class="center"><a href="privacy.html">Read the full privacy policy →</a></p>
+    </div>
+  </section>
+
+  <section id="faq" class="tinted">
+    <div class="wrap narrow">
+      <h2 class="section-title">Questions</h2>
+      <div class="ornament"></div>
+      <details><summary>Which devices do I need?</summary><p>An iPhone on iOS 18 or later and an Apple Watch on watchOS 11 or later.</p></details>
+      <details><summary>Does it know by itself when I finish a station?</summary><p>No, you tap. That way the split is yours and not a guess. There's a beta setting that buzzes when a run looks done, and you still confirm it.</p></details>
+      <details><summary>Can I use it for a training simulation?</summary><p>Yes. Pick Simulation when you set it up. It runs the same 8 runs and 8 stations.</p></details>
+      <details><summary>Do I need my iPhone on me during the race?</summary><p>No. The watch times the race by itself and sends it to your iPhone later.</p></details>
+      <details><summary>Do I need a Strava account?</summary><p>No. Strava is optional and everything else works without it.</p></details>
+      <p class="center more"><a href="support.html">Another question? Visit support →</a></p>
+    </div>
+  </section>
+
+  <section id="beta">
+    <div class="wrap">
+      <div class="download-card">
+        <img class="icon" src="assets/icon.webp" width="96" height="96" alt="SplitRox app icon">
+        <h2>Try it before your next race</h2>
+        <p>SplitRox is in beta. You'll get it through TestFlight, Apple's free app for testing.</p>
+        <a class="btn" href="#">Join the TestFlight beta</a>
+        <p class="req">Invite link coming soon. iPhone on iOS 18 or later, Apple Watch on watchOS 11 or later.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="last">
+    <div class="wrap narrow">
+      <div class="creator">
+        <div class="avatar"><img loading="lazy" src="assets/avatar.jpg" alt="Alireza Toghiani" width="96" height="96"></div>
+        <div>
+          <h2>Made by Alireza Toghiani</h2>
+          <p>SplitRox is built by one independent iOS developer. I read every message, so if something's missing or broken, tell me.</p>
+          <div class="links"><a class="chip" href="support.html">Support</a><a class="chip" href="https://alireza12t.github.io/">My other apps</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="strip-band"></div>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/icon.webp" alt="" width="40" height="40"><span>SplitRox</span></div>
+        <p>Track every run and station of your Hyrox race from your wrist.</p>
+      </div>
+      <div>
+        <h2>App</h2>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#screens">Screenshots</a></li>
+          <li><a href="#beta">TestFlight beta</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="https://alireza12t.github.io/">About the developer</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">SplitRox is an independent app. It isn't made by, endorsed by or connected to HYROX. HYROX, Apple, Apple Watch, iPhone and Strava are trademarks of their owners.</p>
+    <div class="foot-bottom"><span>© 2026 Alireza Toghiani Khorasgani</span><span>Made in Canada</span></div>
+  </div>
+</footer>
+</body>
+</html>
