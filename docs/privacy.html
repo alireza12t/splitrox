@@ -46,28 +46,31 @@
 <p>SplitRox is built by one developer, Alireza Toghiani Khorasgani. The short version: your races stay on your watch and iPhone, there's no account, and there are no ads, analytics or tracking. Race data goes to Strava only if you connect Strava and tap Post.</p>
 
 <h2>What's saved on your devices</h2>
-<p>SplitRox saves your race setup, your split times, and the calories and heart rate for each race. This is stored on your Apple Watch and iPhone, and your watch sends each race to your iPhone. I don't run a server for SplitRox, so none of it is sent to me.</p>
+<p>SplitRox saves your race setup, your split times, and the calories and heart rate for each race. This is stored on your Apple Watch and iPhone, and your watch sends each race to your iPhone. None of it is sent to me. SplitRox has one small server, only for connecting Strava, and your races never go through it.</p>
 <p>If you back up your iPhone with iCloud or a computer, your races can be part of that backup. Apple handles those backups.</p>
 
 <h2>Apple Health</h2>
 <p>If you allow it, SplitRox uses Apple Health like this:</p>
 <ul>
-<li><strong>Reads</strong> heart rate, active calories and workouts, to show your numbers during and after a race.</li>
+<li><strong>Reads</strong> heart rate, active calories, walking and running distance and workouts, to show your numbers during and after a race.</li>
 <li><strong>Saves</strong> each race as a workout, with the active calories and a marker for each split.</li>
 </ul>
 <p>Health data is never used for advertising and never sold. It leaves your devices only as part of a Strava post or something you choose to share. You can change access any time in the Health app on your iPhone.</p>
 
 <h2>Motion and steps</h2>
-<p>Two optional watch features, the run-end hint and the pace warning, use wrist movement, steps and the distance estimated from your steps. Both are off until you turn them on. These readings are used live on the watch and SplitRox doesn't save them. SplitRox doesn't use GPS or your location.</p>
+<p>Two optional watch features, the run-end hint and the pace warning, use wrist movement, steps and the distance estimated from your steps. Both are off until you turn them on. The watch also shows pace and distance during a run. These readings are used live. The only part SplitRox saves is when you were running, kept with the race on your devices to work out your Roxzone time. SplitRox doesn't use GPS or your location.</p>
 
 <h2>Garmin watches</h2>
 <p>Using a Garmin watch is optional and off until you tap Connect in SplitRox's Settings. Garmin Connect, Garmin's own app, then asks which watch SplitRox may use. After that your iPhone sends the race setup to SplitRox on your Garmin, and the watch sends each race back, with its splits, calories and heart rate, over Bluetooth. That's why SplitRox asks for Bluetooth. A race stays on the watch until your iPhone has saved it.</p>
 <p>The Garmin app also saves each race as an activity on your watch, like any Garmin workout. Garmin Connect may sync it to your Garmin account, and <a href="https://www.garmin.com/privacy/connect/">Garmin's privacy policy</a> covers that. You can stop the link any time with Disconnect Garmin in Settings.</p>
 
 <h2>Strava</h2>
-<p>Strava is optional. When you connect it, you sign in on Strava's own page and SplitRox never sees your password. Strava gives the app an access key and your name, and both are kept in the Keychain on your iPhone.</p>
-<p>When you tap Post, SplitRox sends that race to Strava: the date and time, every split, the calories and heart rate, and the title and description, which can include your division and goal. The option to include calories only changes the description. Calories are still in the race file.</p>
-<p>After that, <a href="https://www.strava.com/legal/privacy">Strava's privacy policy</a> covers what you posted. Disconnecting in SplitRox's Settings removes the access key from your iPhone and asks Strava to cancel it. Races you already posted stay on Strava until you delete them there.</p>
+<p>Strava is optional. SplitRox asks Strava for one permission, to post activities for you. It doesn't ask to read your activities.</p>
+<p><strong>Connecting.</strong> You sign in on Strava's own page and SplitRox never sees your password. Strava gives the app access keys and your Strava athlete number. Both are kept in the Keychain on your iPhone. The number is used for the link to your Strava profile.</p>
+<p><strong>The SplitRox server.</strong> Strava only gives out and renews access keys through a server, so they pass through mine, which runs on Amazon Web Services. It doesn't keep them. It keeps a scrambled code made from your athlete number and the date you connected, to count how many people are connected, because Strava limits that. It doesn't store your name, your races or any health data. Amazon handles your IP address to deliver the request, and I don't log it.</p>
+<p><strong>Posting.</strong> When you tap Post, your iPhone sends that race straight to Strava: the date and time, every split, the distance, the calories and heart rate, and the title and description, which can include your division and goal. The option to include calories only changes the description. Calories are still in the race file. After that, <a href="https://www.strava.com/legal/privacy">Strava's privacy policy</a> covers what you posted.</p>
+<p><strong>Disconnecting.</strong> Tap Disconnect Strava in SplitRox's Settings, or remove SplitRox in your Strava settings under My Apps. Your access keys are cancelled and the code on the server is deleted, normally right away. If you disconnect in the app without a connection, it finishes the next time you open SplitRox online. Races you already posted stay on Strava until you delete them there.</p>
+<p>What SplitRox gets from Strava is never sold, shared, used for ads or used to train AI. To ask what's stored about you, or to have it deleted, email me and I'll confirm when it's done.</p>
 
 <h2>Photos and sharing</h2>
 <p>You can add a photo to a share picture or video. SplitRox only gets the photo you pick, and the picture is made on your iPhone. It goes only where you choose to share or save it.</p>
